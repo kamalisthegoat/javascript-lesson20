@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <section>
+            <img class="mySlides" src="1.jpg" style="height: 250px;">
+            <img class="mySlides" src="2.jpg" style="height: 250px;">
+            <img class="mySlides" src="3.jpg" style="height: 250px;">
+            <img class="mySlides" src="4.jpg" style="height: 250px;">
+        </section>
+
+        <script>
+            var myindex = 0;
+            carousel();
+
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("mySlides");
+                for (i = 0; i < x.length;  i++) {
+                    x[i].style.display = "none";                 
+                }
+
+                myindex++;
+                if (myindex > x.length) {myindex = 1}x[myindex - 1].style.display = "block";
+                setTimeout(carousel, 2000);
+            }
+            </script>
+
+    </body>
+</html>
